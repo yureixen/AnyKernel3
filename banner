@@ -2,7 +2,8 @@
        Zincore Forge by YUREI
 ====================================
 Device   : Redmi 7/Y3
-Chipset  : Snapdragon 632 (SDM632)
+Chipset  : Snapdragon 632
+Platform : msm8953
 Android  : 13 - 17
 Kernel   : Linux 4.9
 ====================================
