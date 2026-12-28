@@ -12,14 +12,14 @@ do.cleanup=1
 do.cleanuponabort=0
 device.name1=onclite
 device.name2=onc
-supported.versions=13 - 17
+supported.versions=14 - 17
 supported.patchlevels=
 supported.vendorpatchlevels=
 '; } # end properties
 
 # boot shell variables
-BLOCK=/dev/block/bootdevice/by-name/boot;
-IS_SLOT_DEVICE=0;
+BLOCK=auto;
+IS_SLOT_DEVICE=auto;
 RAMDISK_COMPRESSION=auto;
 PATCH_VBMETA_FLAG=auto;
 
@@ -28,6 +28,5 @@ PATCH_VBMETA_FLAG=auto;
 
 # boot install
 dump_boot;
-
 write_boot;
 ## end boot install
